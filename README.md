@@ -1,3 +1,5 @@
+
+
 ## 关于此工程 ##
 blazor-hiprint 当时只是为了方便我（并非 hiprint 原作者） 在 Blazor 项目中引入使用，所以以此命名。
  ![当前效果](https://github.com/yc-2503/Blazor-HiPrint/blob/master/docs/images/250521.gif)
@@ -22,10 +24,11 @@ sequenceDiagram
 ## 打印客户端功能 ##
 BlazorHiPrint.Client 包含一个打印客户端(Form1.cs)，提供以下功能：
 - 启动HTTP服务监听5000端口
-- 接收POST请求到 http://localhost:5000/print?filename=abc.pdf
+- 接收POST请求到 http://localhost:5000/print/?filename=abc.pdf
 - 从请求中获取PDF文件内容
 - 自动使用默认打印机打印PDF文档
   
+
 ## MDesignPaper 使用说明 ##
 
 MDesignPaper 是一个可拖拽的设计面板组件，用于创建打印模板。主要功能包括：
@@ -74,5 +77,5 @@ MDesignPaper 是一个可拖拽的设计面板组件，用于创建打印模板�
 
 ### 部分样式及资源直接使用了
 
-- 👉 vue-plugin-hiprint [https://gitee.com/CcSimple/vue-plugin-hiprint](https://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprint)https://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprint
+- 👉 vue-plugin-hiprint [https://gitee.com/CcSimple/vue-plugin-hiprint](https://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprint)https://gitee.com/CcSimple/vue-plugin-hiprinthttps://gitee.com/CcSimple/vue-plugin-hiprint
 - 👉CodeBeam.MudBlazor.Extensions [https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions](https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions)https://github.com/CodeBeamOrg/CodeBeam.MudBlazor.Extensions
